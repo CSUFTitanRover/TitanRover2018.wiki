@@ -8,18 +8,11 @@ TX2 -
 
 Raspberry Pi 3B -
 * Install VS-Code 
-          Command-line install - Type exactly
-          sudo -s
-          . <( wget -O - https://code.headmelted.com/installers/apt.sh )
-
+          Command-line install - https://code.headmelted.com/
+* Install PlatformIO - http://docs.platformio.org/en/stable/installation.html
 
 Linux -
-Static IP setup
-* Edit /etc/dhcpcd.conf as follows:
-     interface eth0
-     static ip_address=192.168.1.4/24
-     static routers=192.168.1.1
-     static domain_name_servers=192.168.1.1
+* Static IP setup - DHCP Method - https://raspberrypi.stackexchange.com/questions/37920/how-do-i-set-up-networking-wifi-static-ip-address/74428#74428
 
 Arduino - 
 * Requires Ethernet2 files
