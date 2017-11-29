@@ -7,7 +7,10 @@ TX2 -
 
 
 Raspberry Pi 3B -
-
+* Install VS-Code 
+          Command-line install - Type exactly
+          sudo -s
+          . <( wget -O - https://code.headmelted.com/installers/apt.sh )
 
 
 Linux -
